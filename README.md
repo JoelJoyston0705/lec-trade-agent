@@ -1,4 +1,5 @@
 # LEC Trade Intelligence Agent
+
 ### Assignment 2 — Production Agentic System | LEC AI Engineer
 
 A production-grade multi-agent system for international trade intelligence, built for London Export Corporation's AI division. The agent orchestrates 6 specialised tools to answer complex, multi-step trade queries — shipping cost calculations, tariff lookups, document compliance checks, and currency conversions.
@@ -54,12 +55,15 @@ pytest tests/ -v
 # 4. Start the API server
 uvicorn main:app --reload
 
-# 5. Query the agent
+# 5. Open interactive API docs
+Visit: http://localhost:8000/docs
+
+# 6. Query the agent
 curl -X POST http://localhost:8000/query \
   -H "Content-Type: application/json" \
   -d '{"query": "What is the total cost in GBP to import 500 tonnes of steel from Shanghai including all duties?"}'
 
-# 6. Run evaluation suite
+# 7. Run evaluation suite
 python evaluation/run_eval.py
 ```
 
@@ -67,14 +71,14 @@ python evaluation/run_eval.py
 
 ## The 6 Tools
 
-| Tool | Purpose | Data Source |
-|------|---------|-------------|
-| `web_search_tool` | Real-time trade news, tariff updates, commodity prices | Tavily API (mock fallback) |
-| `calculator_tool` | Deterministic arithmetic — freight, margins, duties | Pure Python AST eval |
-| `knowledge_base_tool` | Port data, shipping routes, supplier directories | Structured mock DB |
-| `document_qa_tool` | Letter of Credit, customs compliance rules | BM25 over trade documents |
-| `currency_converter_tool` | Live FX rates — GBP, USD, CNY, EUR, AED, SGD | Frankfurter API (free, no key) |
-| `tariff_lookup_tool` | UK import duties, anti-dumping rates, HS codes | Mock UK Trade Tariff data |
+| Tool                      | Purpose                                                | Data Source                    |
+| ------------------------- | ------------------------------------------------------ | ------------------------------ |
+| `web_search_tool`         | Real-time trade news, tariff updates, commodity prices | Tavily API (mock fallback)     |
+| `calculator_tool`         | Deterministic arithmetic — freight, margins, duties    | Pure Python AST eval           |
+| `knowledge_base_tool`     | Port data, shipping routes, supplier directories       | Structured mock DB             |
+| `document_qa_tool`        | Letter of Credit, customs compliance rules             | BM25 over trade documents      |
+| `currency_converter_tool` | Live FX rates — GBP, USD, CNY, EUR, AED, SGD           | Frankfurter API (free, no key) |
+| `tariff_lookup_tool`      | UK import duties, anti-dumping rates, HS codes         | Mock UK Trade Tariff data      |
 
 ---
 
@@ -82,19 +86,19 @@ python evaluation/run_eval.py
 
 ```
 # Multi-tool, multi-step
-"What is the total landed cost in GBP to import 500 tonnes of hot-rolled 
+"What is the total landed cost in GBP to import 500 tonnes of hot-rolled
 steel from Shanghai, including shipping, anti-dumping duty, and VAT?"
 
 # Document compliance
-"What documents are required for Letter of Credit LC-2026-LEC-0047 
+"What documents are required for Letter of Credit LC-2026-LEC-0047
 and are partial shipments permitted?"
 
 # Route comparison
-"Compare shipping costs and transit times from Shanghai to Felixstowe 
+"Compare shipping costs and transit times from Shanghai to Felixstowe
 versus Rotterdam. Show cost difference in USD."
 
 # Full shipment plan
-"Plan a complete shipment of 500 tonnes of steel from Baosteel Shanghai 
+"Plan a complete shipment of 500 tonnes of steel from Baosteel Shanghai
 to LEC London — total days, landed cost in GBP, required documents."
 ```
 
@@ -103,9 +107,10 @@ to LEC London — total days, landed cost in GBP, required documents."
 ## Agent Behaviour
 
 **Planning:** The agent states an explicit plan before calling any tools:
+
 ```
-PLAN: [1: Look up tariff rates for steel] → [2: Get shipping route data] → 
-      [3: Calculate CIF value] → [4: Apply anti-dumping duty] → 
+PLAN: [1: Look up tariff rates for steel] → [2: Get shipping route data] →
+      [3: Calculate CIF value] → [4: Apply anti-dumping duty] →
       [5: Add VAT] → [6: Convert to GBP] → [Final: Present total landed cost]
 ```
 
@@ -121,16 +126,15 @@ PLAN: [1: Look up tariff rates for steel] → [2: Get shipping route data] →
 
 Run `python evaluation/run_eval.py` to reproduce. Results saved to `evaluation/results.json`.
 
-| Metric | Value |
-|--------|-------|
-| Overall success rate | 70% (7/10) |
-| Easy queries | 100% (2/2) |
-| Medium queries | 80% (4/5) |
-| Hard queries | 33% (1/3) |
-| Avg tokens/query |2,907 |
-| Avg latency | 6.7s |
+| Metric                  | Value       |
+| ----------------------- | ----------- |
+| Overall success rate    | 70% (7/10)  |
+| Easy queries            | 100% (2/2)  |
+| Medium queries          | 80% (4/5)   |
+| Hard queries            | 33% (1/3)   |
+| Avg tokens/query        | 2,907       |
+| Avg latency             | 6.7s        |
 | Total cost (10 queries) | $0.0058 USD |
-
 
 ---
 
@@ -167,6 +171,7 @@ lec_agent/
 See `docs/architecture.md` for full failure mode analysis.
 
 **Short version:**
+
 1. **Web search fallback** — Without a Tavily API key, mock responses are used. Real-world queries may drift.
 2. **Knowledge base is mock** — Shipping rates, port data, and supplier info are representative but not live.
 3. **Parallel execution** — LangGraph ToolNode handles parallel tool calls natively when the LLM requests them. Concurrency at 100+ users would require Redis-backed state and a proper task queue.
