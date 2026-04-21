@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Shanghai",
+    "code": "CNSHA",
+    "country": "China",
+    "lat": 31.23,
+    "lon": 121.47,
+    "avg_handling_days": 3,
+    "annual_teu": 47300000,
+    "notes": "World's busiest container port"
+  },
+  {
+    "name": "Felixstowe",
+    "code": "GBFXT",
+    "country": "United Kingdom",
+    "lat": 51.96,
+    "lon": 1.35,
+    "avg_handling_days": 2,
+    "annual_teu": 4000000,
+    "notes": "UK's largest container port"
+  },
+  {
+    "name": "London Gateway",
+    "code": "GBLON",
+    "country": "United Kingdom",
+    "lat": 51.5,
+    "lon": 0.48,
+    "avg_handling_days": 1,
+    "annual_teu": 1500000,
+    "notes": "Deep-water port, close to London"
+  },
+  {
+    "name": "Rotterdam",
+    "code": "NLRTM",
+    "country": "Netherlands",
+    "lat": 51.9,
+    "lon": 4.48,
+    "avg_handling_days": 2,
+    "annual_teu": 14800000,
+    "notes": "Europe's largest port, major transshipment hub"
+  },
+  {
+    "name": "Hamburg",
+    "code": "DEHAM",
+    "country": "Germany",
+    "lat": 53.55,
+    "lon": 9.99,
+    "avg_handling_days": 2,
+    "annual_teu": 8700000,
+    "notes": "Germany's largest port"
+  },
+  {
+    "name": "Shenzhen (Yantian)",
+    "code": "CNSZX",
+    "country": "China",
+    "lat": 22.55,
+    "lon": 114.26,
+    "avg_handling_days": 2,
+    "annual_teu": 28770000,
+    "notes": "South China manufacturing hub"
+  },
+  {
+    "name": "Singapore",
+    "code": "SGSIN",
+    "country": "Singapore",
+    "lat": 1.29,
+    "lon": 103.85,
+    "avg_handling_days": 1,
+    "annual_teu": 37400000,
+    "notes": "Major transshipment hub, Southeast Asia"
+  },
+  {
+    "name": "Dubai (Jebel Ali)",
+    "code": "AEJEA",
+    "country": "UAE",
+    "lat": 24.97,
+    "lon": 55.07,
+    "avg_handling_days": 2,
+    "annual_teu": 14500000,
+    "notes": "Middle East hub, gateway to Gulf markets"
+  },
+  {
+    "name": "Mumbai (JNPT)",
+    "code": "INJNP",
+    "country": "India",
+    "lat": 18.95,
+    "lon": 72.95,
+    "avg_handling_days": 4,
+    "annual_teu": 6000000,
+    "notes": "India's largest container port"
+  },
+  {
+    "name": "Tianjin",
+    "code": "CNTSN",
+    "country": "China",
+    "lat": 39.02,
+    "lon": 117.71,
+    "avg_handling_days": 3,
+    "annual_teu": 21000000,
+    "notes": "Gateway port for Beijing and North China"
+  }
+]

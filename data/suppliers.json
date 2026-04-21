@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Baosteel Group",
+    "country": "China",
+    "commodity": "steel",
+    "min_order": "500 tonnes",
+    "lead_time_days": 45,
+    "reliability_score": 8.5,
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "payment_terms": "LC at sight or T/T 30 days",
+    "port": "CNSHA"
+  },
+  {
+    "name": "HBIS Group",
+    "country": "China",
+    "commodity": "steel",
+    "min_order": "1000 tonnes",
+    "lead_time_days": 60,
+    "reliability_score": 8.2,
+    "certifications": [
+      "ISO 9001"
+    ],
+    "payment_terms": "LC 90 days",
+    "port": "CNTSN"
+  },
+  {
+    "name": "Jiangsu Shagang",
+    "country": "China",
+    "commodity": "steel wire rod",
+    "min_order": "200 tonnes",
+    "lead_time_days": 30,
+    "reliability_score": 7.9,
+    "certifications": [
+      "ISO 9001"
+    ],
+    "payment_terms": "T/T 50% advance",
+    "port": "CNSHA"
+  },
+  {
+    "name": "Zhejiang Textiles Co",
+    "country": "China",
+    "commodity": "textiles",
+    "min_order": "5000 metres",
+    "lead_time_days": 21,
+    "reliability_score": 8.0,
+    "certifications": [
+      "OEKO-TEX",
+      "ISO 9001"
+    ],
+    "payment_terms": "LC at sight",
+    "port": "CNSHA"
+  },
+  {
+    "name": "Tata Steel Europe",
+    "country": "United Kingdom",
+    "commodity": "steel",
+    "min_order": "100 tonnes",
+    "lead_time_days": 14,
+    "reliability_score": 9.1,
+    "certifications": [
+      "ISO 9001",
+      "CE Mark"
+    ],
+    "payment_terms": "Net 30 days",
+    "port": "GBFXT"
+  },
+  {
+    "name": "Reliance Industries",
+    "country": "India",
+    "commodity": "petrochemicals",
+    "min_order": "50 tonnes",
+    "lead_time_days": 35,
+    "reliability_score": 8.7,
+    "certifications": [
+      "ISO 9001",
+      "ISO 14001"
+    ],
+    "payment_terms": "LC at sight",
+    "port": "INJNP"
+  },
+  {
+    "name": "Emirates Steel",
+    "country": "UAE",
+    "commodity": "steel rebar",
+    "min_order": "500 tonnes",
+    "lead_time_days": 25,
+    "reliability_score": 8.3,
+    "certifications": [
+      "ISO 9001",
+      "CE Mark"
+    ],
+    "payment_terms": "LC 60 days",
+    "port": "AEJEA"
+  }
+]

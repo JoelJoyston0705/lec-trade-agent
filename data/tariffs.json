@@ -1,0 +1,90 @@
+[
+  {
+    "hs_code": "7208",
+    "description": "steel flat-rolled hot-rolled",
+    "uk_mfn_rate": "0%",
+    "anti_dumping": {
+      "CN": "17.2% (definitive measure)",
+      "IN": "None",
+      "UA": "None"
+    },
+    "preferential_rates": {
+      "CN": "MFN rate + AD duty",
+      "JP": "0%"
+    },
+    "notes": "UK Trade Remedy: Anti-dumping measures in force for Chinese origin"
+  },
+  {
+    "hs_code": "7209",
+    "description": "steel flat-rolled cold-rolled",
+    "uk_mfn_rate": "0%",
+    "anti_dumping": {
+      "CN": "19.7% (definitive measure)",
+      "IN": "None"
+    },
+    "preferential_rates": {
+      "CN": "MFN + AD",
+      "KR": "0% under UK-Korea FTA"
+    },
+    "notes": "Cold-rolled flat products \u2014 higher AD duty than hot-rolled"
+  },
+  {
+    "hs_code": "7213",
+    "description": "steel wire rod",
+    "uk_mfn_rate": "0%",
+    "anti_dumping": {
+      "CN": "None currently",
+      "TR": "None"
+    },
+    "preferential_rates": {},
+    "notes": "Standard MFN rate applies for most origins"
+  },
+  {
+    "hs_code": "5208",
+    "description": "woven cotton fabrics textiles",
+    "uk_mfn_rate": "8%",
+    "anti_dumping": {
+      "CN": "None"
+    },
+    "preferential_rates": {
+      "BD": "0% under UK GSP",
+      "PK": "0% under UK GSP"
+    },
+    "notes": "Developing country preferential access under UK GSP scheme"
+  },
+  {
+    "hs_code": "8471",
+    "description": "computers laptops electronics automatic data processing",
+    "uk_mfn_rate": "0%",
+    "anti_dumping": {
+      "CN": "None"
+    },
+    "preferential_rates": {},
+    "notes": "IT Agreement \u2014 zero duty for most electronic products"
+  },
+  {
+    "hs_code": "2709",
+    "description": "crude petroleum oil",
+    "uk_mfn_rate": "0%",
+    "anti_dumping": {
+      "SA": "None",
+      "AE": "None",
+      "RU": "Sanctioned \u2014 import prohibited"
+    },
+    "preferential_rates": {},
+    "notes": "Russian crude oil imports prohibited under UK sanctions"
+  },
+  {
+    "hs_code": "8703",
+    "description": "passenger vehicles cars automotive",
+    "uk_mfn_rate": "6.5%",
+    "anti_dumping": {
+      "CN": "Under review 2026"
+    },
+    "preferential_rates": {
+      "JP": "0% under UK-Japan CEPA",
+      "KR": "0% under UK-Korea FTA"
+    },
+    "notes": "Electric vehicles from China under trade remedy investigation"
+  }
+]
