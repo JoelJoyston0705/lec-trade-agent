@@ -10,6 +10,7 @@ import os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from agent import run_agent
+# Evaluation harness — grades agent responses against keyword and tool-use criteria
 from evaluation.queries import EVALUATION_QUERIES
 
 
